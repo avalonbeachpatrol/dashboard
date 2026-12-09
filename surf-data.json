@@ -1,8 +1,8 @@
 {
-  "surf_height": "2-3",
-  "wave_period": 8,
-  "swell_direction": "S",
+  "surf_height": "1-2",
+  "wave_period": 7,
+  "swell_direction": "SE",
   "source": "DeepSwell Avalon / 30th Street",
   "source_url": "https://deepswell.com/surf-report/US/New-Jersey/Avalon-30th-Street/2149",
-  "updated_at": "2026-12-08T16:03:00.155728+00:00"
+  "updated_at": "2026-12-09T01:48:58.753292+00:00"
 }
